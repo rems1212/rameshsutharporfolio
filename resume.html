@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Printable professional résumé for Ramesh Suthar, front-end, MERN stack and WordPress developer.">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Résumé — Ramesh Suthar">
+    <meta property="og:description" content="Professional experience, projects, education and technical skills for Ramesh Suthar, developer based in Vadodara, India.">
+    <meta property="og:type" content="profile">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Résumé — Ramesh Suthar">
+    <meta name="twitter:description" content="Professional experience, projects, education and technical skills for Ramesh Suthar.">
+    <title>Résumé — Ramesh Suthar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css?v=182">
+    <style>
+      body { background: #fffefa; }
+      .resume-page { width: min(900px, calc(100% - 40px)); margin: 34px auto; }
+      .resume-toolbar { display: flex; justify-content: space-between; align-items: center; padding-bottom: 18px; border-bottom: 1px solid var(--line); }
+      .resume-toolbar a { font-size: 14px; text-decoration: none; }
+      .resume-print { padding: 10px 16px; border: 0; border-radius: 999px; background: var(--ink); color: white; font: 600 14px var(--sans); cursor: pointer; transition: background-color .25s ease; }
+      .resume-print:hover, .resume-print:focus-visible { background: var(--olive); }
+      .resume-heading { padding: 35px 0 22px; border-bottom: 2px solid var(--ink); }
+      .resume-heading h1 { margin-bottom: 4px; font: 800 clamp(36px, 7vw, 62px)/1 var(--display); letter-spacing: -.07em; }
+      .resume-heading p { margin: 10px 0 0; color: var(--muted); font-size: 14px; }
+      .resume-heading .resume-role { color: var(--olive); font-weight: 600; }
+      .resume-section { padding-top: 21px; }
+      .resume-section h2 { margin-bottom: 12px; color: var(--coral); font: 700 12px var(--display); letter-spacing: .12em; text-transform: uppercase; }
+      .resume-section p { margin-bottom: 8px; font-size: 13px; }
+      .resume-columns { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+      .resume-entry { margin-bottom: 14px; }
+      .resume-entry h3 { margin: 0 0 3px; font-size: 14px; }
+      .resume-entry .resume-meta { margin-bottom: 5px; color: var(--supporting); font-size: 12px; }
+      .resume-entry ul { padding-left: 17px; margin: 4px 0; color: var(--muted); font-size: 12px; }
+      .resume-entry li { margin-bottom: 3px; }
+      .resume-skill { margin-bottom: 7px; font-size: 12px; line-height: 1.6; }
+      .resume-label { display: inline-block; min-width: 130px; font-weight: 700; }
+      @media print {
+        @page { size: A4; margin: 15mm; }
+        .resume-page { width: 100%; margin: 0; }
+        .resume-toolbar { display: none; }
+        .resume-heading { padding-top: 0; }
+        .resume-section { padding-top: 14px; }
+        a { color: inherit; text-decoration: none; }
+      }
+      @media (max-width: 600px) {
+        .resume-columns { grid-template-columns: 1fr; gap: 0; }
+        .resume-label { min-width: 110px; }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="resume-page">
+      <div class="resume-toolbar"><a href="index.html">← Back to portfolio</a><button class="resume-print" type="button" onclick="window.print()">Print / save as PDF</button></div>
+      <header class="resume-heading">
+        <h1>Ramesh Suthar</h1>
+        <p class="resume-role">Front-End Developer · MERN Stack Developer · WordPress Developer · Shopify Developer · UI/UX Developer</p>
+        <p>Vadodara, India · <a href="mailto:remssuthar1213@gmail.com">remssuthar1213@gmail.com</a> · <a href="tel:+916355293096">+91 6355293096</a> · <a href="https://www.linkedin.com/in/ramesh-suthar-25773b1b0">LinkedIn</a></p>
+      </header>
+      <section class="resume-section">
+        <h2>Profile</h2>
+        <p>Front-end and MERN stack developer with experience across 3 companies. I have delivered 10+ websites and worked with 20+ client projects. My work includes WordPress, Shopify, UI/UX and responsive web development. I handle requirements, development, testing, client communication and deployment.</p>
+      </section>
+      <section class="resume-section">
+        <h2>Professional experience</h2>
+        <article class="resume-entry"><h3>Front-End &amp; WordPress Developer · Ashvya Services Pvt. Ltd.</h3><p class="resume-meta">March 2026 – Present</p><ul><li>Designed, developed and deployed 10+ responsive websites using WordPress and modern front-end technologies.</li><li>Built interactive interfaces using HTML, CSS, JavaScript, React.js, Bootstrap and Tailwind CSS.</li><li>Created scrolling, timeline and interactive animations using GSAP and ScrollTrigger.</li><li>Managed client meetings, requirements, feedback, development, testing, deployment and ongoing updates.</li><li>Redesigned existing websites and delivered regular updates based on ongoing client requirements.</li><li>Maintained regular communication with old and recurring clients to ensure timely support and project follow-ups.</li></ul></article>
+        <article class="resume-entry"><h3>WordPress Developer · Maskoid Technology</h3><p class="resume-meta">September 2025 – February 2026 · Vadodara</p><ul><li>Developed and delivered static and dynamic websites for 5–7 clients.</li><li>Implemented WordPress customizations and practical features through code.</li><li>Redesigned existing websites and delivered ongoing updates according to client requirements.</li><li>Maintained regular communication with old and recurring clients for feedback, revisions and support.</li></ul></article>
+        <article class="resume-entry"><h3>Front-End / MERN Stack Developer · Taruna Technology</h3><p class="resume-meta">January 2025 – August 2025 · Vadodara</p><ul><li>Built custom, responsive websites using HTML, CSS, Bootstrap and JavaScript.</li><li>Designed complete website structures and modern interfaces for client projects.</li><li>Developed functional MERN stack modules for canteen, quotation and inventory applications.</li><li>Delivered and demonstrated websites for 20+ clients, while coordinating communication and projects.</li></ul></article>
+      </section>
+      <div class="resume-columns">
+        <section class="resume-section">
+          <h2>Education</h2>
+          <article class="resume-entry"><h3>Master of Computer Applications</h3><p class="resume-meta">Oct 2023 – May 2025 · Ahmedabad</p><p>GTU – Government of MCA College, Ahmedabad · Graduated 2025 · CGPA: 7.75</p></article>
+          <article class="resume-entry"><h3>Bachelor of Commerce</h3><p class="resume-meta">Oct 2018 – May 2021 · Vadodara</p><p>The Maharaja Sayajirao University of Baroda · Graduated 2021 · Grade: C</p></article>
+          <article class="resume-entry"><h3>Class 12 (Commerce)</h3><p class="resume-meta">Jun 2017 – Apr 2018 · Vadodara</p><p>Shree VidhyaMandir Vidhyalay · Result: 60%</p></article>
+          <article class="resume-entry"><h3>Class 10</h3><p class="resume-meta">Jun 2015 – Apr 2016 · Vadodara</p><p>Shree VidhyaMandir Vidhyalay · Result: 60%</p></article>
+        </section>
+        <section class="resume-section">
+          <h2>Projects</h2>
+          <article class="resume-entry"><h3>CLIFT – Sports Tournament &amp; Turf Management CRM</h3><p>Sports tournament and turf management platform; admin panel, role-based user management, registration, OTP, JWT, protected routes, tournament creation, turf booking, payments, email and WhatsApp notifications.</p></article>
+          <article class="resume-entry"><h3>AI-Powered Chatbot</h3><p>ChatGPT-inspired conversational interface; frontend/backend communication, state management and AI response workflows.</p></article>
+          <article class="resume-entry"><h3>Automated Workflow &amp; Notification System</h3><p>n8n automations for email and WhatsApp notifications after form submissions; form-to-Excel data collection; explored AI chatbot workflows.</p></article>
+          <article class="resume-entry"><h3>Python Projects</h3><p>HR resume screening system; task manager, to-do app, weather checker, authentication system, file organizer, password manager, web scanner and expense tracker.</p></article>
+          <article class="resume-entry"><h3>Interactive Scrolling &amp; Animation Websites</h3><p>Scroll-based layouts, timeline animations, scroll-triggered transitions, 3D effects and smooth interactive experiences.</p></article>
+          <article class="resume-entry"><h3>Water Supply Management System · Academic group project, 2025</h3><p>Complete responsive frontend; registration, login, signup, and water-supply order creation and management.</p></article>
+        </section>
+      </div>
+      <section class="resume-section">
+        <h2>Technical skills</h2>
+        <p class="resume-skill"><span class="resume-label">Frontend:</span> HTML5, CSS3, SCSS, JavaScript, React.js, Bootstrap, Tailwind CSS</p>
+        <p class="resume-skill"><span class="resume-label">CMS:</span> WordPress, Shopify</p>
+        <p class="resume-skill"><span class="resume-label">Backend &amp; database:</span> Node.js, Express.js, Python, REST APIs, MongoDB</p>
+        <p class="resume-skill"><span class="resume-label">Authentication:</span> JWT, OTP Verification, Password Hashing, Role-Based Access Control</p>
+        <p class="resume-skill"><span class="resume-label">Animation &amp; 3D:</span> GSAP, ScrollTrigger, Three.js, React Three Fiber</p>
+        <p class="resume-skill"><span class="resume-label">Automation &amp; AI:</span> n8n, Workflow Automation, AI API Integration, ChatGPT, Gemini, Google AI Studio, DeepSeek, Antigravity, Lovable AI, Bolt AI, Replit AI, Blackbox AI</p>
+        <p class="resume-skill"><span class="resume-label">Tools &amp; design:</span> GitHub, Postman, VS Code, Cursor, Figma, Canva, Adobe Illustrator, CapCut</p>
+        <p class="resume-skill"><span class="resume-label">Other:</span> Responsive Web Design, Deployment, GoDaddy, Hostinger, Vercel, Railway, Netlify, Google Cloud, Resend, Client Communication, Project Coordination</p>
+      </section>
+      <div class="resume-columns">
+        <section class="resume-section"><h2>Languages</h2><p>English · Hindi · Gujarati</p></section>
+        <section class="resume-section"><h2>Interests</h2><p>Cricket · Music · Travel · Video shooting · Photography · Video editing</p></section>
+      </div>
+    </main>
+  </body>
+</html>

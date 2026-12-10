@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="25" y1="8" x2="592" y2="462" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D9EEF2"/>
+      <stop offset="1" stop-color="#C3E0E7"/>
+    </linearGradient>
+    <linearGradient id="water" x1="82" y1="157" x2="178" y2="281" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4DA7C1"/>
+      <stop offset="1" stop-color="#287896"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" rx="26" fill="url(#bg)"/>
+  <circle cx="550" cy="90" r="75" fill="#fff" fill-opacity=".26"/>
+  <rect x="44" y="40" width="552" height="400" rx="22" fill="#F9FCFC" stroke="#D8E9E9" stroke-width="2"/>
+  <path d="M66 40h508a22 22 0 0 1 22 22v47H44V62a22 22 0 0 1 22-22Z" fill="#EAF3F3"/>
+  <circle cx="73" cy="77" r="6" fill="#EB927F"/>
+  <circle cx="94" cy="77" r="6" fill="#E8BE72"/>
+  <circle cx="115" cy="77" r="6" fill="#6BAE9C"/>
+  <text x="155" y="82" fill="#27444C" font-family="Arial,sans-serif" font-size="15" font-weight="700">WATER SUPPLY</text>
+  <rect x="73" y="139" width="168" height="256" rx="16" fill="#EAF4F5"/>
+  <circle cx="157" cy="205" r="50" fill="#fff"/>
+  <path d="M157 168c-15 20-30 37-30 52a30 30 0 0 0 60 0c0-15-15-32-30-52Z" fill="url(#water)"/>
+  <path d="M141 220c5 7 11 10 18 10" stroke="#BFE9F1" stroke-width="4" stroke-linecap="round"/>
+  <text x="104" y="289" fill="#2B4B52" font-family="Arial,sans-serif" font-size="13" font-weight="700">SUPPLY OVERVIEW</text>
+  <text x="105" y="310" fill="#7B989D" font-family="Arial,sans-serif" font-size="10">Manage daily orders</text>
+  <rect x="101" y="334" width="111" height="34" rx="17" fill="#317D91"/>
+  <text x="123" y="356" fill="#fff" font-family="Arial,sans-serif" font-size="10" font-weight="700">NEW ORDER</text>
+  <text x="272" y="154" fill="#718A8D" font-family="Arial,sans-serif" font-size="10" font-weight="700">RECENT ORDERS</text>
+  <rect x="267" y="171" width="291" height="65" rx="13" fill="#fff" stroke="#E3ECEB" stroke-width="2"/>
+  <circle cx="292" cy="203" r="13" fill="#D9EEF2"/>
+  <path d="M292 194c-4 5-7 9-7 12a7 7 0 0 0 14 0c0-3-3-7-7-12Z" fill="#4DA7C1"/>
+  <text x="317" y="198" fill="#34545A" font-family="Arial,sans-serif" font-size="11" font-weight="700">Order #1048</text>
+  <text x="317" y="215" fill="#8A9FA1" font-family="Arial,sans-serif" font-size="9">20L cans · 2 items</text>
+  <rect x="474" y="192" width="66" height="22" rx="11" fill="#E4F2E9"/>
+  <text x="486" y="207" fill="#4B8A68" font-family="Arial,sans-serif" font-size="8" font-weight="700">DELIVERED</text>
+  <rect x="267" y="250" width="291" height="65" rx="13" fill="#fff" stroke="#E3ECEB" stroke-width="2"/>
+  <circle cx="292" cy="282" r="13" fill="#D9EEF2"/>
+  <path d="M292 273c-4 5-7 9-7 12a7 7 0 0 0 14 0c0-3-3-7-7-12Z" fill="#4DA7C1"/>
+  <text x="317" y="277" fill="#34545A" font-family="Arial,sans-serif" font-size="11" font-weight="700">Order #1049</text>
+  <text x="317" y="294" fill="#8A9FA1" font-family="Arial,sans-serif" font-size="9">20L cans · 4 items</text>
+  <rect x="474" y="271" width="66" height="22" rx="11" fill="#FFF2DC"/>
+  <text x="486" y="286" fill="#B58236" font-family="Arial,sans-serif" font-size="8" font-weight="700">IN ROUTE</text>
+  <rect x="267" y="329" width="291" height="66" rx="13" fill="#fff" stroke="#E3ECEB" stroke-width="2"/>
+  <circle cx="292" cy="362" r="13" fill="#D9EEF2"/>
+  <path d="M292 353c-4 5-7 9-7 12a7 7 0 0 0 14 0c0-3-3-7-7-12Z" fill="#4DA7C1"/>
+  <text x="317" y="357" fill="#34545A" font-family="Arial,sans-serif" font-size="11" font-weight="700">Order #1050</text>
+  <text x="317" y="374" fill="#8A9FA1" font-family="Arial,sans-serif" font-size="9">20L cans · 1 item</text>
+  <rect x="474" y="350" width="66" height="22" rx="11" fill="#E8EEF8"/>
+  <text x="486" y="365" fill="#6682B4" font-family="Arial,sans-serif" font-size="8" font-weight="700">PROCESSING</text>
+</svg>

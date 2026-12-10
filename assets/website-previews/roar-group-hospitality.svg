@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="800" y1="0" x2="800" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#142128"/>
+      <stop offset=".58" stop-color="#31434A"/>
+      <stop offset="1" stop-color="#B18157"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#C9A678" stop-opacity=".76"/>
+      <stop offset="1" stop-color="#E9D1A4" stop-opacity=".2"/>
+    </linearGradient>
+    <linearGradient id="shade" x1="800" y1="550" x2="800" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#121719" stop-opacity="0"/>
+      <stop offset="1" stop-color="#121719" stop-opacity=".82"/>
+    </linearGradient>
+    <filter id="blur" x="0" y="0" width="1600" height="1000" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="30"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#sky)"/>
+  <circle cx="1250" cy="290" r="155" fill="#D9B17C" fill-opacity=".72" filter="url(#blur)"/>
+  <circle cx="1250" cy="290" r="86" fill="#E5C493" fill-opacity=".78"/>
+  <path d="M0 594L220 468L382 576L580 403L796 590L1004 437L1216 595L1410 465L1600 583V1000H0V594Z" fill="#283438" fill-opacity=".78"/>
+  <path d="M0 691L253 539L493 695L710 535L950 688L1196 520L1600 724V1000H0V691Z" fill="#182326"/>
+  <path d="M407 1000V502C407 463 438 432 477 432H868C907 432 938 463 938 502V1000H407Z" fill="#192326"/>
+  <path d="M470 1000V536C470 513 488 495 511 495H834C857 495 875 513 875 536V1000H470Z" fill="url(#glass)"/>
+  <path d="M670 496V1000M470 672H875M470 846H875" stroke="#1D292C" stroke-width="16"/>
+  <path d="M296 1000V640C296 602 327 571 365 571H407V1000H296Z" fill="#202B2E"/>
+  <path d="M938 1000V571H993C1031 571 1062 602 1062 640V1000H938Z" fill="#202B2E"/>
+  <path d="M282 1000H1080" stroke="#D0AA78" stroke-opacity=".62" stroke-width="5"/>
+  <rect width="1600" height="1000" fill="url(#shade)"/>
+  <path d="M112 108H188" stroke="#D4AE7D" stroke-width="3"/>
+  <text x="112" y="179" fill="#F2EDE3" font-family="Arial, sans-serif" font-size="35" font-weight="700" letter-spacing="8">ROAR GROUP</text>
+  <text x="112" y="221" fill="#D8C6AB" font-family="Arial, sans-serif" font-size="16" letter-spacing="6">HOSPITALITY</text>
+  <text x="112" y="808" fill="#F7F1E8" font-family="Georgia, serif" font-size="65">A stay worth</text>
+  <text x="112" y="885" fill="#E2BE8D" font-family="Georgia, serif" font-size="65">remembering.</text>
+  <text x="1160" y="925" fill="#F5E9D7" font-family="Arial, sans-serif" font-size="14" letter-spacing="4">PREVIEW CONCEPT · SCREENSHOT NOT PROVIDED</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 48" preserveAspectRatio="none">
+  <defs>
+    <filter id="fiber-edge" x="-1%" y="-30%" width="102%" height="160%">
+      <feTurbulence type="fractalNoise" baseFrequency=".025 .32" numOctaves="2" seed="53" result="fiber"/>
+      <feDisplacementMap in="SourceGraphic" in2="fiber" scale="2.5" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+  <path fill="#fff" filter="url(#fiber-edge)" d="M0 22 L12 15 L34 25 L54 12 L71 13 L85 12 L105 22 L115 27 L131 28 L149 25 L157 23 L180 18 L190 26 L210 20 L223 18 L231 30 L238 24 L256 35 L266 22 L277 25 L289 29 L311 18 L326 35 L334 21 L352 24 L372 14 L393 16 L406 25 L417 26 L437 12 L450 28 L458 22 L472 17 L486 18 L502 21 L513 26 L521 35 L539 14 L558 27 L578 16 L590 24 L607 27 L613 24 L629 27 L636 24 L643 29 L650 22 L671 23 L689 20 L695 35 L714 20 L737 25 L747 18 L765 21 L778 28 L785 12 L795 23 L810 14 L830 26 L840 17 L863 35 L884 24 L892 26 L900 26 L909 19 L916 35 L931 29 L941 35 L959 16 L970 19 L981 28 L991 22 L1006 21 L1013 27 L1031 23 L1049 14 L1069 16 L1078 12 L1090 23 L1106 26 L1116 22 L1127 35 L1146 26 L1159 24 L1177 35 L1188 28 L1198 20 L1200 24 L1200 48 L0 48 Z"/>
+</svg>

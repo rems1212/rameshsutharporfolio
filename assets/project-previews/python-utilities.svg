@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="20" y1="20" x2="620" y2="472" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#172638"/>
+      <stop offset="1" stop-color="#283D4A"/>
+    </linearGradient>
+    <linearGradient id="chart" x1="354" y1="337" x2="549" y2="212" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6DC3A1"/>
+      <stop offset="1" stop-color="#8ED9BD"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" rx="26" fill="url(#bg)"/>
+  <circle cx="548" cy="79" r="73" fill="#6DC3A1" fill-opacity=".08"/>
+  <rect x="42" y="39" width="556" height="402" rx="22" fill="#F5F7F5"/>
+  <path d="M64 39h512a22 22 0 0 1 22 22v51H42V61a22 22 0 0 1 22-22Z" fill="#E8EEEB"/>
+  <circle cx="71" cy="77" r="6" fill="#F08F7D"/>
+  <circle cx="92" cy="77" r="6" fill="#E9B966"/>
+  <circle cx="113" cy="77" r="6" fill="#79B99A"/>
+  <text x="155" y="82" fill="#263832" font-family="Arial,sans-serif" font-size="15" font-weight="700">MY UTILITY DESK</text>
+  <text x="72" y="145" fill="#75847D" font-family="Arial,sans-serif" font-size="10" font-weight="700">QUICK TOOLS</text>
+  <rect x="72" y="162" width="146" height="94" rx="15" fill="#E4F1EB"/>
+  <circle cx="100" cy="191" r="15" fill="#79B99A"/>
+  <path d="m93 191 5 5 10-11" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="91" y="226" fill="#36584B" font-family="Arial,sans-serif" font-size="11" font-weight="700">TASK MANAGER</text>
+  <text x="91" y="242" fill="#799188" font-family="Arial,sans-serif" font-size="9">3 tasks in progress</text>
+  <rect x="234" y="162" width="146" height="94" rx="15" fill="#E7EEF8"/>
+  <circle cx="262" cy="191" r="15" fill="#7196CB"/>
+  <path d="M257 192h10m-5-5v10" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="253" y="226" fill="#3D5478" font-family="Arial,sans-serif" font-size="11" font-weight="700">WEATHER</text>
+  <text x="253" y="242" fill="#8294AC" font-family="Arial,sans-serif" font-size="9">Vadodara · 28°</text>
+  <rect x="396" y="162" width="172" height="94" rx="15" fill="#F7EFE1"/>
+  <circle cx="426" cy="191" r="15" fill="#D6A75F"/>
+  <path d="M420 194h12m-10-6h8" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="418" y="226" fill="#745A31" font-family="Arial,sans-serif" font-size="11" font-weight="700">EXPENSE TRACKER</text>
+  <text x="418" y="242" fill="#A08A66" font-family="Arial,sans-serif" font-size="9">Monthly overview</text>
+  <rect x="72" y="278" width="496" height="128" rx="15" fill="#fff" stroke="#E4E9E6" stroke-width="2"/>
+  <text x="94" y="307" fill="#54645D" font-family="Arial,sans-serif" font-size="10" font-weight="700">WEEKLY ACTIVITY</text>
+  <path d="M99 369 156 344l53 12 62-44 62 25 61-19 64 19 63-37" stroke="url(#chart)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M99 369 156 344l53 12 62-44 62 25 61-19 64 19 63-37v51H99v-13Z" fill="#8ED9BD" fill-opacity=".15"/>
+  <path d="M100 385h450" stroke="#E5EAE7" stroke-width="2"/>
+</svg>

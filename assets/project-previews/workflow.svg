@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="20" y1="30" x2="615" y2="456" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7F1E7"/>
+      <stop offset="1" stop-color="#E9E1D2"/>
+    </linearGradient>
+    <linearGradient id="center" x1="220" y1="168" x2="424" y2="328" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#343F38"/>
+      <stop offset="1" stop-color="#202A25"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" rx="26" fill="url(#bg)"/>
+  <circle cx="522" cy="94" r="63" fill="#D9C6A7" fill-opacity=".26"/>
+  <rect x="44" y="46" width="552" height="388" rx="21" fill="#FFFEFB" stroke="#E3DCCD" stroke-width="2"/>
+  <text x="76" y="91" fill="#363A34" font-family="Arial,sans-serif" font-size="16" font-weight="700">AUTOMATED WORKFLOW</text>
+  <text x="76" y="112" fill="#929084" font-family="Arial,sans-serif" font-size="11">Form received · Follow-up in progress</text>
+  <path d="M183 251h81m-9-9 9 9-9 9m132-9h80m-9-9 9 9-9 9" stroke="#B8AA92" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="70" y="174" width="115" height="155" rx="17" fill="#F5F1E8" stroke="#E4D9C8" stroke-width="2"/>
+  <rect x="91" y="196" width="42" height="42" rx="13" fill="#E4B66E"/>
+  <path d="M101 208h22m-22 8h22m-22 8h14" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  <text x="88" y="271" fill="#42433B" font-family="Arial,sans-serif" font-size="12" font-weight="700">NEW FORM</text>
+  <rect x="88" y="286" width="68" height="6" rx="3" fill="#D8D2C7"/>
+  <rect x="88" y="301" width="51" height="6" rx="3" fill="#E7E1D7"/>
+  <rect x="264" y="158" width="132" height="186" rx="20" fill="url(#center)"/>
+  <circle cx="330" cy="216" r="28" fill="#D6AA68"/>
+  <path d="M330 200v32m-11-22h22m-25 16h28" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  <text x="288" y="277" fill="#fff" font-family="Arial,sans-serif" font-size="12" font-weight="700">WORKFLOW</text>
+  <text x="287" y="298" fill="#D6D9D4" font-family="Arial,sans-serif" font-size="10">Route · Process · Notify</text>
+  <circle cx="330" cy="322" r="5" fill="#8CC6A3"/>
+  <rect x="455" y="174" width="115" height="155" rx="17" fill="#F1F5F0" stroke="#D8E3D8" stroke-width="2"/>
+  <circle cx="488" cy="217" r="21" fill="#6BA985"/>
+  <path d="m478 217 7 7 13-15" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="473" y="271" fill="#42433B" font-family="Arial,sans-serif" font-size="12" font-weight="700">FOLLOW-UP</text>
+  <rect x="473" y="286" width="68" height="6" rx="3" fill="#D6E2D6"/>
+  <rect x="473" y="301" width="52" height="6" rx="3" fill="#E1E9E0"/>
+  <rect x="237" y="382" width="166" height="25" rx="12.5" fill="#F1E8D8"/>
+  <text x="267" y="399" fill="#75654B" font-family="Arial,sans-serif" font-size="10" font-weight="700">CONNECTED STEPS</text>
+</svg>

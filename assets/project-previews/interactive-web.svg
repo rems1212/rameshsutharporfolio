@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="25" y1="8" x2="592" y2="462" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#35242B"/>
+      <stop offset="1" stop-color="#6A3940"/>
+    </linearGradient>
+    <linearGradient id="page" x1="116" y1="113" x2="512" y2="382" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FBE6C5"/>
+      <stop offset="1" stop-color="#F4C994"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" rx="26" fill="url(#bg)"/>
+  <circle cx="550" cy="85" r="77" fill="#F2B674" fill-opacity=".12"/>
+  <rect x="57" y="46" width="526" height="387" rx="22" fill="#FCFAF6"/>
+  <path d="M79 46h482a22 22 0 0 1 22 22v40H57V68a22 22 0 0 1 22-22Z" fill="#EEEAE3"/>
+  <circle cx="87" cy="77" r="6" fill="#E58878"/>
+  <circle cx="108" cy="77" r="6" fill="#E7B46E"/>
+  <circle cx="129" cy="77" r="6" fill="#7DA98A"/>
+  <rect x="167" y="68" width="263" height="17" rx="8.5" fill="#FCFBF8"/>
+  <text x="179" y="80" fill="#A29D94" font-family="Arial,sans-serif" font-size="8">thoughtful.design / explore</text>
+  <rect x="57" y="108" width="526" height="325" fill="url(#page)"/>
+  <text x="91" y="151" fill="#8D5145" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="2">A CREATIVE WEB STUDY</text>
+  <text x="91" y="201" fill="#372A2C" font-family="Georgia,serif" font-size="38" font-weight="700">Move with</text>
+  <text x="91" y="243" fill="#A45445" font-family="Georgia,serif" font-size="38" font-style="italic">the story.</text>
+  <rect x="92" y="266" width="214" height="7" rx="3.5" fill="#C5A58E"/>
+  <rect x="92" y="284" width="182" height="7" rx="3.5" fill="#D1B8A1"/>
+  <rect x="92" y="311" width="115" height="34" rx="17" fill="#493238"/>
+  <text x="115" y="332" fill="#fff" font-family="Arial,sans-serif" font-size="10" font-weight="700">EXPLORE MORE</text>
+  <rect x="349" y="151" width="192" height="224" rx="96" fill="#C66F56" transform="rotate(7 349 151)"/>
+  <circle cx="447" cy="260" r="59" fill="#EDB76F"/>
+  <circle cx="447" cy="260" r="39" fill="#F8E3BE"/>
+  <path d="M448 224v72m-36-36h72" stroke="#A45445" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 7"/>
+  <circle cx="388" cy="173" r="13" fill="#F7E5C9"/>
+  <circle cx="524" cy="350" r="9" fill="#F7E5C9"/>
+  <path d="M355 388c48 20 112 20 167-2" stroke="#A45445" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 7"/>
+</svg>
