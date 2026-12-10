@@ -1977,7 +1977,7 @@ const updateJourneyPortal = () => {
   let portalOpacity = 0;
 
   if (journeyPortalImage?.naturalWidth) {
-    const imageFit = Math.min(
+    const imageFit = Math.max(
       stageWidth / journeyPortalImage.naturalWidth,
       stageHeight / journeyPortalImage.naturalHeight
     );
@@ -1985,7 +1985,7 @@ const updateJourneyPortal = () => {
     const openingHeight = .598 * journeyPortalImage.naturalHeight * imageFit;
     const openingScale = Math.max(stageWidth / openingWidth, stageHeight / openingHeight) * 1.12;
     const imageScale = openingScale + (1 - openingScale) * easedPortalZoomProgress;
-    journeyPortalImage.style.transform = `scale(${imageScale * portalExitScale})`;
+    journeyPortalImage.style.transform = `scale(${Math.max(1, imageScale * portalExitScale)})`;
     portalOpacity = portalFadeIn;
   }
 
