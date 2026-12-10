@@ -160,7 +160,9 @@ h3 { color: var(--olive); }
   100% { background-position: -180% 50%; opacity: 0; }
 }
 .title-period { color: var(--coral); }
-.hero-subtitle { max-width: 475px; min-height: 66px; margin-bottom: 11px; overflow: hidden; color: var(--olive); font: 500 clamp(17px, 1.8vw, 22px)/1.5 var(--display); letter-spacing: -.035em; perspective: 700px; }
+.hero-subtitle { display: grid; grid-template-areas: "role"; max-width: 475px; min-height: 66px; margin-bottom: 11px; overflow: hidden; color: var(--olive); font: 500 clamp(17px, 1.8vw, 22px)/1.5 var(--display); letter-spacing: -.035em; perspective: 700px; }
+.hero-subtitle-reserved, .hero-role-current { grid-area: role; display: block; min-width: 0; }
+.hero-subtitle-reserved { visibility: hidden; }
 .hero-role-line { display: block; overflow: hidden; }
 .hero-role-word { display: inline-block; margin-right: .24em; transform-origin: 50% 100%; animation: hero-role-word-in .72s cubic-bezier(.22,.68,.26,1) both; will-change: opacity, transform, filter; }
 .hero-subtitle.is-changing .hero-role-word { animation-name: hero-role-word-out; }
